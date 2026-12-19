@@ -1,20 +1,12 @@
 
 <div align="center">
 
-# AYMEN RIANI
-
+## AYMEN RIANI
 ### Software Engineering Student | Backend Development | AI Integration
 
 **Building · Learning · Solving Problems**
 
-[![GitHub](https://img.shields.io/badge/GitHub-AYMEN--RN-111111?style=for-the-badge&logo=github&logoColor=FACC15)](https://github.com/AYMEN-RN)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=FACC15)](https://www.linkedin.com/in/aymen-riani/)
-
 </div>
-
----
-
-## About Me
 
 Hello! I'm **Aymen Riani**, a final-year Software Engineering and Distributed Information Systems engineering student at **ENSET Mohammedia, Morocco**.
 
@@ -27,3 +19,12 @@ I have a strong interest in:
 I enjoy building things, solving problems, exploring new technologies, and continuously improving my skills.
 
 Outside of coding, I'm also a **chess enthusiast**. ♟️
+
+---
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-AYMEN--RN-111111?style=for-the-badge&logo=github&logoColor=FACC15)](https://github.com/AYMEN-RN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=FACC15)](https://www.linkedin.com/in/aymen-riani-950705282/)
+
+</div>
