@@ -27,12 +27,3 @@ I have a strong interest in:
 I enjoy building things, solving problems, exploring new technologies, and continuously improving my skills.
 
 Outside of coding, I'm also a **chess enthusiast**. ♟️
-
----
-## Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=FACC15)](https://www.linkedin.com/in/aymen-riani/)
-[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FACC15)](https://github.com/AYMEN-RN)
-</div>
