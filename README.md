@@ -8,7 +8,7 @@
 
 </div>
 
-Hello! I'm **Aymen Riani**, a final-year Software Engineering and Distributed Information Systems engineering student at **ENSET Mohammedia, Morocco**.
+Hello! I'm **Aymen Riani**, a final-year Software Engineering and Distributed Information Systems student at **ENSET Mohammedia, Morocco**.
 
 I have a strong interest in:
 
